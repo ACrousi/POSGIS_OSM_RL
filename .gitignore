@@ -1,0 +1,20 @@
+
+# Python cache  
+__pycache__/
+**/__pycache__/
+
+# Ignore logs and models contents and directories
+logs/
+**/logs/
+models/
+**/models/
+
+eval/
+**/eval/
+
+# Ignore pbf files in osm_docker
+osm_docker/**/*.pbf
+
+# Ignore all .env files
+**/.env
+rl_tuning/.env
